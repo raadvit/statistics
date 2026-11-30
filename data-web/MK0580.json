@@ -1,6 +1,6 @@
 {
   "product_id": "MK0580",
-  "name": "100g Argor Heraeus Investiční stříbrný slitek",
+  "name": "Argor Heraeus 100g Argor-Heraeus Investiční stříbrný slitek",
   "prices": [
     {"date": "2016-01-01", "price": 1716},
     {"date": "2016-03-01", "price": 1823},
@@ -63,8 +63,7 @@
     {"date": "2026-08-10", "price": 7138},
     {"date": "2026-08-17", "price": 7317},
     {"date": "2026-08-24", "price": 7456},
-    {"date": "2026-08-31", "price": 7237},
-    {"date": "2026-09-01", "price": 7232},
+    {"date": "2026-08-31", "price": 7234},
     {"date": "2026-09-02", "price": 7001},
     {"date": "2026-09-03", "price": 7131},
     {"date": "2026-09-04", "price": 7257},
@@ -124,6 +123,7 @@
     {"date": "2026-11-24", "price": 5122},
     {"date": "2026-11-25", "price": 4921},
     {"date": "2026-11-26", "price": 5026},
-    {"date": "2026-11-27", "price": 5298}
+    {"date": "2026-11-27", "price": 5298},
+    {"date": "2026-11-30", "price": 5330}
   ]
 }

@@ -1,6 +1,6 @@
 {
   "product_id": "MK0927",
-  "name": "5g Argor Heraeus - Rok kozy 2027 - Investiční zlatý slitek",
+  "name": "Argor Heraeus 5g Argor-Heraeus - Rok kozy 2027 - Investiční zlatý slitek",
   "prices": [
     {"date": "2026-11-13", "price": 15471},
     {"date": "2026-11-16", "price": 15392},
@@ -12,6 +12,7 @@
     {"date": "2026-11-24", "price": 14973},
     {"date": "2026-11-25", "price": 14454},
     {"date": "2026-11-26", "price": 14634},
-    {"date": "2026-11-27", "price": 14890}
+    {"date": "2026-11-27", "price": 14890},
+    {"date": "2026-11-30", "price": 14976}
   ]
 }

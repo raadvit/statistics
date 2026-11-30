@@ -1,6 +1,6 @@
 {
   "product_id": "MK0565",
-  "name": "2g Argor Heraeus Kinebar investiční zlatý slitek",
+  "name": "Argor Heraeus 2g Argor-Heraeus Kinebar investiční zlatý slitek",
   "prices": [
     {"date": "2016-01-01", "price": 2103},
     {"date": "2016-03-01", "price": 2226},
@@ -63,8 +63,7 @@
     {"date": "2026-08-10", "price": 6770},
     {"date": "2026-08-17", "price": 6890},
     {"date": "2026-08-24", "price": 7059},
-    {"date": "2026-08-31", "price": 6983},
-    {"date": "2026-09-01", "price": 6818},
+    {"date": "2026-08-31", "price": 6900},
     {"date": "2026-09-02", "price": 6763},
     {"date": "2026-09-03", "price": 6756},
     {"date": "2026-09-04", "price": 6878},
@@ -124,6 +123,7 @@
     {"date": "2026-11-24", "price": 5948},
     {"date": "2026-11-25", "price": 5801},
     {"date": "2026-11-26", "price": 5888},
-    {"date": "2026-11-27", "price": 6083}
+    {"date": "2026-11-27", "price": 6083},
+    {"date": "2026-11-30", "price": 6137}
   ]
 }

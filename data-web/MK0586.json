@@ -1,6 +1,6 @@
 {
   "product_id": "MK0586",
-  "name": "400Oz Argor Heraeus Investiční zlatý slitek - litý",
+  "name": "Argor Heraeus 400Oz Argor-Heraeus Investiční zlatý slitek - litý",
   "prices": [
     {"date": "2016-01-01", "price": 11607165},
     {"date": "2016-03-01", "price": 12282708},
@@ -63,8 +63,7 @@
     {"date": "2026-08-10", "price": 37487250},
     {"date": "2026-08-17", "price": 38078195},
     {"date": "2026-08-24", "price": 39116956},
-    {"date": "2026-08-31", "price": 38833158},
-    {"date": "2026-09-01", "price": 37764484},
+    {"date": "2026-08-31", "price": 38298821},
     {"date": "2026-09-02", "price": 37359333},
     {"date": "2026-09-03", "price": 37391224},
     {"date": "2026-09-04", "price": 38074333},
@@ -124,6 +123,7 @@
     {"date": "2026-11-24", "price": 33289750},
     {"date": "2026-11-25", "price": 32236619},
     {"date": "2026-11-26", "price": 32630140},
-    {"date": "2026-11-27", "price": 33244573}
+    {"date": "2026-11-27", "price": 33244573},
+    {"date": "2026-11-30", "price": 33628990}
   ]
 }
