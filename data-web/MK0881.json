@@ -3,7 +3,6 @@
   "name": "ČNB Bankovka 25 Kčs 1953 UNC",
   "prices": [
     {"date": "2026-06-01", "price": 590},
-    {"date": "2026-06-15", "price": 590},
     {"date": "2026-06-22", "price": 590},
     {"date": "2026-06-29", "price": 590},
     {"date": "2026-07-06", "price": 590},
