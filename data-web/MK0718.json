@@ -1,11 +1,10 @@
 {
   "product_id": "MK0718",
-  "name": "Royal Canadian Mint Zlatá investiční mince Maple Leaf 1 Oz",
+  "name": "Royal Canadian Mint Zlatá investiční mince Maple Leaf 1 Oz 2025",
   "prices": [
     {"date": "2026-04-01", "price": 107700},
     {"date": "2026-05-01", "price": 107700},
     {"date": "2026-06-01", "price": 107700},
-    {"date": "2026-06-22", "price": 107700},
     {"date": "2026-06-29", "price": 107700},
     {"date": "2026-07-06", "price": 107700},
     {"date": "2026-07-13", "price": 107700},
