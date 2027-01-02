@@ -1,6 +1,6 @@
 {
   "product_id": "MK0693",
-  "name": "Argor Heraeus 1 Oz Argor-Heraeus Investiční Platinový slitek",
+  "name": "Argor Heraeus 1 Oz Argor-Heraeus Investiční platinový slitek",
   "prices": [
     {"date": "2016-01-01", "price": 32531},
     {"date": "2016-03-01", "price": 35120},
@@ -51,7 +51,7 @@
     {"date": "2026-04-01", "price": 63250},
     {"date": "2026-05-01", "price": 59345},
     {"date": "2026-06-01", "price": 49950},
-    {"date": "2026-07-06", "price": 49395},
+    {"date": "2026-07-01", "price": 49395},
     {"date": "2026-07-13", "price": 49048},
     {"date": "2026-07-20", "price": 48827},
     {"date": "2026-07-27", "price": 48664},

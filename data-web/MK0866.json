@@ -1,6 +1,6 @@
 {
   "product_id": "MK0866",
-  "name": "Münze Österreich Platinová investiční mince Wiener Philharmoniker 1/25 Oz 2026",
+  "name": "Münze Österreich Platinová investiční mince Wiener Philharmoniker 1/25 Oz 2027",
   "prices": [
     {"date": "2016-01-01", "price": 1877},
     {"date": "2016-03-01", "price": 2026},
@@ -51,7 +51,7 @@
     {"date": "2026-04-01", "price": 3885},
     {"date": "2026-05-01", "price": 3872},
     {"date": "2026-06-01", "price": 3310},
-    {"date": "2026-07-06", "price": 3286},
+    {"date": "2026-07-01", "price": 3286},
     {"date": "2026-07-13", "price": 2419},
     {"date": "2026-07-20", "price": 2350},
     {"date": "2026-07-27", "price": 2342},
